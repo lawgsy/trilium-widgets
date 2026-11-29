@@ -1,22 +1,19 @@
 # Lawgsy's EPUB Preview
 ## Instructions
-Add a note of type 'Widget' and paste in the code found in `EPUB Preview.js`. Then add the `jszip.min.js` NOTE ID as described below.
+1. Add a note of type 'Widget' and paste in the code found in `EPUB Preview.js`.
+2. Add the external `jszip.min.js` as described below and put the IDs into the note created above
+3. Reload TriliumNext (Ctrl+R)
 
-
-The required JS libraries can be added by - for each required library:
-
-1. Add a note (anywhere you like), of type JavaScript (Trillium Frontend), and give it a name (eg. `epub.min.js` and `jszip.min.js`, or whatever you think makes sense)
+### The required JS library can be added by:
+1. Add a note (anywhere you like), of type JavaScript (Trillium Frontend), and give it a name (eg. `jszip.min.js`, or whatever you think makes sense)
 2. Open the note, paste the library into it (you can literally copy and paste the contents of the `.min.js` files of the library into the note
 3. Copy the NOTE ID (click the lower right 🛈 information icon)
-4. Paste NOTE ID into the correct field at the top of the widget(s) that require that specific library
+4. Paste NOTE ID into the correct field at the top of the widget(s) that require this specific library
 
 I myself like to make a EPUB Widgets note (somewhere out of the way of normal notes) and putting the `epub.min.js` library, `jszip.min.js`library,`EPUB Preview`and`EPUB Viewer` under it as children.
 
-
 ## Requirements
-
-### jszip.min.js:
-Can be found at [https://cdnjs.com/libraries/jszip](https://cdnjs.com/libraries/jszip)
+*jszip.min.js* - [https://cdnjs.com/libraries/jszip](https://cdnjs.com/libraries/jszip)
 
 
 ## Features

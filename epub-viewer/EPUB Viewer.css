@@ -1,0 +1,142 @@
+.epub-reader-container {
+    display:flex;
+    flex-direction:column;
+    height:calc(100vh - 95px);
+    min-height:500px;
+    border:1px solid var(--main-border-color);
+    border-radius:6px;
+    overflow:hidden;
+    background:var(--main-background-color);
+    color:var(--main-text-color);
+    margin:6px 10px;
+}
+
+.epub-toolbar {
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:6px 10px;
+    background:var(--accented-background-color);
+    border-bottom:1px solid var(--main-border-color);
+    gap:6px;
+    flex-wrap:wrap;
+}
+.epub-toolbar div {
+    display:flex;
+    align-items:center;
+}
+
+.epub-viewer {
+    flex:1; width:100%; height:100%; padding:0 24px; box-sizing:border-box; overflow:hidden; position:relative;
+}
+.epub-footer {
+    display:flex; align-items:center; justify-content:space-between; padding:4px 12px; background:var(--accented-background-color); border-top:1px solid var(--main-border-color); font-size:0.78em; opacity:0.85; gap:10px;
+}
+.epub-footer span {
+    white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
+}
+.epub-book-title {
+    font-weight:600; max-width:45%;
+}
+.epub-chapter-title {
+    max-width:50%; text-align:right;
+}
+
+/* This is a self-chaining class, to 'boost' specificity - an alternative would be to append !important to every property below */
+.epub-toc.epub-toc,
+.epub-toc:hover.epub-toc:hover,
+.epub-toc:focus.epub-toc:focus {
+    width:250px;
+    max-width:260px;
+    margin-left:4px;
+    height:30px;
+    padding:2px 6px;
+    font-size:0.85em;
+    background:var(--main-background-color);
+    color:var(--main-text-color);
+    border-color:var(--main-border-color);
+    box-sizing:border-box;
+}
+
+.epub-btn.epub-btn.epub-btn.epub-btn {
+    height:30px;
+    padding:0 7px;
+    min-width:26px;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    font-size:0.85em;
+    box-sizing:border-box;
+}
+.epub-btn-find.epub-btn-find.epub-btn-find.epub-btn-find {
+    width:20px;
+    height:22px;
+    padding:0;
+    margin:0;
+    border:none;
+    border-radius:3px;
+    background:transparent;
+    color:var(--main-text-color);
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    font-size:0.75em;
+    cursor:pointer;
+}
+
+.epub-page-input.epub-page-input,
+.epub-page-input:hover.epub-page-input:hover,
+.epub-page-input:focus.epub-page-input:focus {
+    width:58px;
+    height:30px;
+    text-align:center;
+    padding:2px 4px;
+    font-size:0.95em;
+    background:var(--main-background-color);
+    color:var(--main-text-color);
+    border-color:var(--main-border-color);
+    box-sizing:border-box;
+}
+
+.epub-find-box,
+.epub-find-box:hover,
+.epub-find-box:focus {
+    display:flex;
+    align-items:center;
+    background:var(--main-background-color);
+    border:1px solid var(--main-border-color);
+    border-radius:4px;
+    padding:0 4px;
+    height:30px;
+    gap:1px;
+    box-sizing:border-box;
+}
+
+.epub-search-input.epub-search-input,
+.epub-search-input:hover.epub-search-input:hover,
+.epub-search-input:focus.epub-search-input:focus {
+    width:110px;
+    height:100%;
+    border:none;
+    outline:none;
+    background:transparent;
+    color:var(--main-text-color);
+    font-size:0.85em;
+    padding:0 4px;
+}
+
+.epub-search-count {
+    font-size:0.78em;
+    opacity:0.75;
+    padding:0 3px;
+    white-space:nowrap;
+}
+epub-reader-container img, epub-reader-container svg {
+  max-width: 100% !important;
+  max-height: calc(100vh - 175px) !important;
+  width: auto !important;
+  height: auto !important;
+  object-fit: contain !important;
+  break-inside: avoid !important;
+  page-break-inside: avoid !important;
+}
